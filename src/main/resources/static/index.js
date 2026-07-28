@@ -1,2 +1,2 @@
 console.log("Hello world");
-alert("Being Infinity");
+//alert("Being Infinity");
