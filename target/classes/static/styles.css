@@ -1,3 +1,27 @@
-h1{
-    color: brown;
+h1 {
+    color: blue;
+}
+
+.nav-bar {
+    border-width: 2px;
+    border-color: gray;
+    border-style: solid;
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.nav-bar a{
+    padding: 25px;
+    text-decoration: none;
+    color: grey;
+}
+
+.nav-bar a:hover {
+    color: black;
+}
+
+body {
+    margin: 0px;
+    background-color: aquamarine;
 }
